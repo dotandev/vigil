@@ -16,7 +16,7 @@
     "@noble/hashes": "^2.0.1",
     "bs58": "^6.0.0",
     "near-api-js": "^7.5.3",
-    "viem": "^2.57.19"
+    "viem": "^2.58.10"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
